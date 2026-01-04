@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm run test:run:*)",
+      "Bash(cat:*)",
+      "Bash(npx vitest:*)",
+      "Bash(del \"C:\\\\Users\\\\katou\\\\OneDrive\\\\デスクトップ\\\\todo-next\\\\vitest.config.ts\")",
+      "Bash(ren \"C:\\\\Users\\\\katou\\\\OneDrive\\\\デスクトップ\\\\todo-next\\\\vitest.config.ts\")",
+      "Bash(git add:*)"
+    ]
+  }
+}
